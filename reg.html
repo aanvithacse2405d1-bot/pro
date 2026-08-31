@@ -92,6 +92,9 @@
                 if (password !== confirm_password) {
                     errorMessage += "Passwords do not match.\n";
                 }
+		if(!gender){
+			errorMessage+="Please select your gender.\n";
+		}
 
                 if ( number.length < 10) {
                     errorMessage += "Phone number must be at least 10 digits long.\n";
